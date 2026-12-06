@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/",
+      "destination": "https://janji-sambang.alexanderkevin716.chatgpt.site/"
+    },
+    {
       "source": "/:path*",
       "destination": "https://janji-sambang.alexanderkevin716.chatgpt.site/:path*"
     }
