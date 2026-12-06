@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/:path*",
-      "destination": "https://branchx-plaza-kramat-jati.alexanderkevin716.chatgpt.site/:path*"
+      "destination": "https://janji-sambang.alexanderkevin716.chatgpt.site/:path*"
     }
   ]
 }
